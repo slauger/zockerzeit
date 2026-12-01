@@ -18,7 +18,7 @@ jobs:
       - name: Install helm-unittest plugin
         env:
           # renovate: datasource=github-releases depName=helm-unittest/helm-unittest
-          HELM_UNITTEST_VERSION: "v1.2.1"
+          HELM_UNITTEST_VERSION: "v1.3.0"
         run: helm plugin install --verify=false --version "${HELM_UNITTEST_VERSION}" https://github.com/helm-unittest/helm-unittest
 
       - name: Helm lint
